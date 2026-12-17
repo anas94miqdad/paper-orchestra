@@ -126,3 +126,34 @@ python paper_writing_cli.py \
 - `--use_plotting` erzeugt nur Konzeptdiagramme bzw. Plots. Für die Endfassung ist BioRender (Lizenz wie im JFB-Paper) vorzuziehen.
 - MDPI verlangt eine Offenlegung der KI-Nutzung (Methods bzw. Acknowledgments).
 - Textrecycling aus dem JFB-Paper vermeiden: Referenzen wiederverwenden, Text neu formulieren und das JFB-Paper zitieren.
+
+---
+
+## 7. Einreichungs-Checkliste (nach den MDPI-*Materials*-Autorenrichtlinien, geprüft am 17.12.2026)
+
+Quelle: https://www.mdpi.com/journal/materials/instructions
+
+**Manuskript**
+- [ ] Als **narratives (kritisches) Review** deklarieren, nicht als „scoping“ oder „systematic“. Für diese verlangt MDPI eine PRISMA-ScR- bzw. PRISMA-Checkliste, ein Flussdiagramm und eine empfohlene Protokoll-Registrierung, was deutlich mehr Aufwand wäre.
+- [ ] Keine neuen, unveröffentlichten Daten (gilt für Reviews).
+- [ ] Abstract: ein Absatz ohne Überschriften, **höchstens ca. 200 Wörter**, nichts, was nicht auch im Haupttext steht.
+- [ ] 3–10 Keywords.
+- [ ] Vollständige Vor- und Nachnamen aller Autor:innen sowie Affiliationen.
+- [ ] Akronyme bei der ersten Nennung definieren: im Abstract, im Haupttext und in der ersten Abbildung bzw. Tabelle.
+- [ ] Back Matter in dieser Reihenfolge: Author Contributions (CRediT) · Funding · **Data Availability Statement** (Pflicht auch für Reviews: „No new data were created or analyzed in this study.“) · Acknowledgments (**inkl. Offenlegung der KI-Nutzung** nach MDPI-Mustertext, da Reviews keinen Methods-Teil haben) · Conflicts of Interest (direkt vor den Referenzen).
+- [ ] Referenzen in der Reihenfolge des Auftretens nummerieren, eckige Klammern **vor** dem Satzzeichen ([1], [1–3], [1,3]), ACS-Stil mit vollen Titeln (EndNote- bzw. Zotero-Stil von MDPI verwenden).
+- [ ] Abbildungen mit **≥ 600 dpi** (PNG, JPEG oder TIFF), nur englischer Text, Dezimalpunkt statt Komma, Tausenderkomma ab fünf Stellen. BioRender-Lizenz bzw. Nachdruckgenehmigung in der Legende angeben.
+- [ ] Graphical Abstract optional (≥ 560 × 1100 px, darf keine Abbildung duplizieren). Er lohnt sich trotzdem, weil BioRender-Material ohnehin entsteht.
+- [ ] **Textrecycling:** Prüfung per iThenticate. Keine Passagen aus dem JFB-Paper übernehmen (sonst Anführungszeichen und Zitat), keine übermäßige Selbstzitation.
+- [ ] Die MDPI-Templates (Word/LaTeX) dürfen **nicht** für Preprints verwendet werden. Ein Preprint ist erlaubt, wenn noch kein Peer Review stattgefunden hat (z. B. Preprints.org).
+
+**Einreichung (SuSy)**
+- [ ] Bei der Einreichung das Special Issue „Advances in Biosensors and Responsive Hydrogels“ auswählen; die Einladung zuvor über den SuSy-Link annehmen.
+- [ ] **Cover Letter:**
+  - Bedeutung des Beitrags, Einordnung in bestehende Arbeiten und Passung zu *Materials* darlegen; hier die Abgrenzung zu den Reviews aus Abschnitt 3 nutzen.
+  - Frühere Einreichungen offenlegen.
+  - Erklären, dass das Manuskript nirgendwo sonst begutachtet wird.
+  - Den Satz aufnehmen: „All authors have approved the manuscript and agree with its submission to *Materials*.“
+- [ ] **Drei Gutachter:innen** im System vorschlagen (nicht im Cover Letter): andere Institutionen, keine aktuellen Kollaborationen, keine gemeinsamen Publikationen in den letzten drei Jahren. Gießener Kolleg:innen scheiden damit aus. Mögliche Kandidat:innen sind Autor:innen der Konkurrenz-Reviews (Acta Biomater 2026, J Control Release 2026) oder der XELCI-Arbeiten, jeweils nach Prüfung auf Interessenkonflikte.
+- [ ] APC 2600 CHF (laut SI-Seite) intern klären; die MDPI-„Discount Policy“ gesondert prüfen, insbesondere ob es einen Rabatt für eingeladene Beiträge oder ein institutionelles Abkommen der JLU gibt.
+- [ ] Nach der Annahme sind keine inhaltlichen Änderungen am Haupttext mehr erlaubt. Inhalt also vor der Einreichung finalisieren.
