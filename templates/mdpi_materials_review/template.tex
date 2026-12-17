@@ -1,0 +1,99 @@
+\documentclass[11pt]{article}
+% Draft template mimicking the section structure of an MDPI "Materials" review.
+% It uses only standard LaTeX packages so the paper-orchestra pipeline can compile it.
+% For submission, transfer the content into the official MDPI LaTeX/Word template
+% (or use the MDPI pre-layout service offered in the invitation).
+
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{times}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{amsmath}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{hyperref}
+\usepackage{url}
+
+%%%%%%%%% TITLE - PLEASE UPDATE TITLE HERE
+\title{Title of the Review}
+
+\author{Author One, Author Two, Author Three\\
+Department of Trauma, Hand and Reconstructive Surgery\\
+Justus-Liebig-University Giessen, Germany
+}
+\date{}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+%%%%%%%%% ABSTRACT %%%%%%%%%
+Abstract here (single paragraph, about 200 words, unstructured: background, aim, main content, conclusions).
+%%%%%%%%% ABSTRACT %%%%%%%%%
+\end{abstract}
+
+\noindent\textbf{Keywords:} keyword 1; keyword 2; keyword 3
+
+\section{Introduction}
+\label{sec:intro}
+%%%%%%%%% INTRODUCTION %%%%%%%%%
+Introduction here: clinical problem, gap in existing reviews, aim and scope of this review, brief description of the literature search approach (databases, cut-off date, narrative design).
+%%%%%%%%% INTRODUCTION %%%%%%%%%
+
+\section{Clinical Requirements: Which Signals Matter}
+\label{sec:requirements}
+%%%%%%%%% REQUIREMENTS %%%%%%%%%
+Clinical diagnostic requirements and measurable signals, including Table 1.
+%%%%%%%%% REQUIREMENTS %%%%%%%%%
+
+\section{Respond: Stimuli-Responsive Hydrogels}
+\label{sec:respond}
+%%%%%%%%% RESPOND %%%%%%%%%
+Responsive hydrogel systems and their evidence.
+%%%%%%%%% RESPOND %%%%%%%%%
+
+\section{Report: Self-Reporting Hydrogels and Read-Out Modalities}
+\label{sec:report}
+%%%%%%%%% REPORT %%%%%%%%%
+Sensing and self-reporting hydrogels grouped by read-out, including Table 2.
+%%%%%%%%% REPORT %%%%%%%%%
+
+\section{Sense-and-Respond: Towards Closed-Loop Hydrogels}
+\label{sec:closed_loop}
+%%%%%%%%% CLOSED LOOP %%%%%%%%%
+Theranostic and closed-loop concepts.
+%%%%%%%%% CLOSED LOOP %%%%%%%%%
+
+\section{Critical Appraisal and Translational Barriers}
+\label{sec:translation}
+%%%%%%%%% TRANSLATION %%%%%%%%%
+Signal specificity, read-out depth, stability, sterilisation, regulation, clinical endpoints.
+%%%%%%%%% TRANSLATION %%%%%%%%%
+
+\section{Conclusions and Outlook}
+\label{sec:conclusion}
+%%%%%%%%% CONCLUSION %%%%%%%%%
+Conclusions here.
+%%%%%%%%% CONCLUSION %%%%%%%%%
+
+\section*{Author Contributions}
+Conceptualization, X.X.; writing---original draft preparation, X.X.; writing---review and editing, X.X. All authors have read and agreed to the published version of the manuscript.
+
+\section*{Funding}
+This research received no external funding.
+
+\section*{Conflicts of Interest}
+The authors declare no conflicts of interest.
+
+\section*{Use of Generative AI}
+Describe any use of generative AI tools (tool, version, purpose) as required by MDPI policy.
+
+%%%%%%%%% REFERENCES %%%%%%%%%
+\bibliographystyle{unsrtnat}
+\bibliography{references}
+%%%%%%%%% REFERENCES %%%%%%%%%
+
+\end{document}
