@@ -1,0 +1,64 @@
+1 28867644 Metsemakers consensus FRI 2018
+2 36266296 Moriarty Nat Rev Dis Primers 2022
+3 38114785 Khalili Sci Rep 2023 incidence 1-2%
+4 32304564 Vallejo Diaz JOT 2020 open fracture rabbit
+5 37871348 Woffenden Injury 2023 costs
+6 39742836 Nyffeler Injury costs
+7 27603155 Zura JAMA Surg 2016 nonunion
+8 10334980 Costerton Science 1999
+9 29929701 Morgenstern Injury 2018 diagnostic
+10 31855973 Govaert JOT 2020
+11 35331479 Onsea Injury 2022 validation
+12 35888576 Windolf Medicina 2022
+13 11755703 Hoffman ADDR 2002
+14 27134415 Koetting MSER 2015
+15 28155060 Malizos JOT 2017 RCT
+16 41665819 Elsheikh AOTS 2026 NMA
+17 42930833 Anees JFB 2026 own review
+18 41539608 Huang JCR 2026
+19 42250667 Koucheki Acta Biomater 2026
+20 41704935 sensor-integrated prostheses FBB 2025
+21 40603592 Ann Biomed Eng 2025 scoping
+22 39451424 King Bioengineering 2024
+23 39650921 Mills Cureus 2024
+24 40410075 Aronson IDCNA 2025
+25 30499325 van den Kieboom BJJ 2018 serum markers
+26 39277525 Trenkwalder Injury 2024
+27 38247429 Qian JMCB 2024 pH-responsive biofilm
+28 41519832 Li Nat Commun 2026 bisphosphonate HA FRI
+29 11121378 Spector AJP Cell 2001 acidic hypoxic fracture
+30 29047220 Walters JTERM 2018 haematoma
+31 40739608 Uzair AHM 2025 XELCI rabbit
+32 25069977 Ibberson Infect Immun 2014 HysA
+33 41277028 Wang ACS Infect Dis 2025 hysA
+34 41161428 Tabassum IJBM 2025 HAase review
+35 22304702 Xiong JACS 2012 lipase nanogel
+36 21344925 Pornpattananangkul JACS 2011 toxin liposome
+37 35481905 Tonkin AHM 2022 capsosomes
+38 39609415 Chen Nat Commun 2024 urinary
+39 39956305 Huang Acta Biomater 2025 ROS HA
+40 37103316 Pu JFB 2023 ROS Ti hydrogel
+41 37885334 Wang AHM 2023 ROS alginate infected bone
+42 28816432 Subramanian ACS AMI 2017 impedance feedback
+43 37490019 Shafaat Angew 2023 wireless biofilm
+44 27399935 Hoyos-Nogues Biosens Bioelectron 2016
+45 41201604 Ernst Unfallchirurgie 2025
+46 39728184 Nowicki JFB 2024 NIRS
+47 30888348 Arifuzzaman Analyst 2019
+48 33181017 Uzair ACS AMI 2020
+49 27435965 ter Boo Acta Biomater 2016 HApN
+50 42290972 Siverino Bioact Mater 2026 GEDAI
+51 35573772 Boot Front Cell Infect Microbiol 2022 sheep prophylaxis+treatment
+52 33305875 Foster J Orthop Res 2021 MRSA single-stage vs PMMA
+53 37754439 De Meo Gels 2023 DACRI vs DAPRI
+54 39071087 Alt Front Med 2024 phage case report
+55 42700800 Walter JCR 2026 phage systematic review
+56 37866403 Chen JCR 2023 alginate microbeads phage+meropenem
+57 42541438 Yolum JBMR A 2026 MSN-HA titanium
+58 29752124 Sutrisno MSEC 2018 HAase multilayer BMP2 TNT
+59 36282689 Rajamanthrilage JoVE 2022 XELCI protocol
+60 31971164 Qiao Biomater Sci 2020 FRET PVA NIR
+61 36826871 Lotfinia JFB 2023 anthocyanin honey alginate
+62 39111468 Su IJBM 2024 chitosan agarose BTB
+63 42184847 Li IJBM 2026 sericin pH
+64 42228941 Chen ACS Nano 2026 AI Janus dressing closed loop
